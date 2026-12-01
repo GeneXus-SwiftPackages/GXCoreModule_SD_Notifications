@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_NotificationsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_NotificationsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Notifications",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Notifications-5.0.0.xcframework.zip",
-			checksum: "50a9b73553ef677424f6799e48f9c515bcf8967b2a044cb4b37f5421a2c70284"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Notifications-5.0.4.xcframework.zip",
+			checksum: "9ee7cb7b6e4c163a0351e036c59edcb872b1a74aa7b9a060b88259d89e2a751d"
 		)
 	]
 )
